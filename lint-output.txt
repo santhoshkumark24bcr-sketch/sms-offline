@@ -1,0 +1,12 @@
+
+> vite_react_shadcn_ts@0.0.0 lint
+> eslint . ; exit $LASTEXITCODE
+
+
+Oops! Something went wrong! :(
+
+ESLint: 9.32.0
+
+No files matching the pattern ";" were found.
+Please check for typing mistakes in the pattern.
+
